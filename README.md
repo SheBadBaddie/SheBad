@@ -8,7 +8,7 @@
 #### 🌟 Creative Direction & Global Trends
 Welcome to the official hub for the **$heBad** brand. 
 
-* 📢 **Join the inner circle:** [EH CHECK DIS OUT](https://ig.me/j/YOUR_LINK_HERE) 👇
+* 📢 **Join the inner circle:** [EH CHECK DIS OUT](https://www.instagram.com/channel/AbbgkTQO01vIDlov/?igsh=OHNkYWMwc2d1M2k4) 👇
 * 📍 **DUB CITY | HI**
 * 🔗 **Collabs & Bookings Below:** [cjet.me/SheBadBaddie](https://cjet.me/SheBadBaddie)
 
